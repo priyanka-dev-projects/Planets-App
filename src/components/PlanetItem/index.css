@@ -1,0 +1,24 @@
+.planet-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.planet-image {
+  width: 300px;
+}
+
+.planet-name {
+  color: #f8fafc;
+  font-family: Roboto;
+  margin-top: 20px;
+  font-weight: 500;
+  font-size: 22px;
+}
+
+.planet-description {
+  color: #f1f5f9;
+  font-family: Roboto;
+  max-width: 600px;
+  text-align: center;
+}
